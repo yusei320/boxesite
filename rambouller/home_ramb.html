@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASBF-Rambouillet - Association Sportive de Boxe Française</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="h-10 w-10 sm:h-12 sm:w-12 bg-primary rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-hand-rock text-white text-lg sm:text-xl"></i>
+                    </div>
+                    <span class="text-white font-bold text-lg sm:text-xl">
+                        <span class="text-primary">ASBF</span> Rambouillet
+                    </span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#accueil" class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Accueil</a>
+                        <a href="#club" class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Le Club</a>
+                        <a href="#entrainements" class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Entraînements</a>
+                        <a href="#competitions" class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Compétitions</a>
+                        <a href="#techniques" class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Techniques</a>
+                        <a href="#contact" class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white text-xl p-2" aria-label="Menu mobile">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="mobile-menu md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 bg-black">
+                <a href="#accueil" class="text-white block px-3 py-3 text-base font-medium hover:bg-gray-800 rounded">Accueil</a>
+                <a href="#club" class="text-white block px-3 py-3 text-base font-medium hover:bg-gray-800 rounded">Le Club</a>
+                <a href="#entrainements" class="text-white block px-3 py-3 text-base font-medium hover:bg-gray-800 rounded">Entraînements</a>
+                <a href="#competitions" class="text-white block px-3 py-3 text-base font-medium hover:bg-gray-800 rounded">Compétitions</a>
+                <a href="#techniques" class="text-white block px-3 py-3 text-base font-medium hover:bg-gray-800 rounded">Techniques</a>
+                <a href="#contact" class="text-white block px-3 py-3 text-base font-medium hover:bg-gray-800 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="gradient-bg hero-height flex items-center justify-center text-white">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8 text-center">
+            <div class="h-24 w-24 sm:h-32 sm:w-32 bg-white rounded-full mx-auto mb-6 sm:mb-8 flex items-center justify-center">
+                <i class="fas fa-hand-rock text-primary text-4xl sm:text-6xl"></i>
+            </div>
+            <h1 class="hero-title text-4xl sm:text-5xl md:text-7xl font-bold mb-4 sm:mb-6">
+                <span class="text-primary">ASBF</span> RAMBOUILLET
+            </h1>
+            <p class="hero-subtitle text-base sm:text-xl md:text-2xl mb-6 sm:mb-8 max-w-3xl mx-auto leading-relaxed">
+                Association Sportive de Boxe Française de Rambouillet - Plus de 20 ans de passion et d'excellence dans l'art de la Savate
+            </p>
+            <div class="hero-buttons flex flex-col sm:flex-row justify-center items-center space-y-3 sm:space-y-0 sm:space-x-4">
+                <button onclick="scrollToSection('contact')" class="bg-primary hover:bg-green-500 text-white font-bold py-3 px-6 sm:py-4 sm:px-8 rounded-lg text-base sm:text-lg transition duration-300 shadow-lg w-full sm:w-auto">
+                    <i class="fas fa-hand-rock mr-2"></i>Rejoignez-nous
+                </button>
+                <button onclick="scrollToSection('club')" class="border-2 border-white text-white hover:bg-white hover:text-black font-bold py-3 px-6 sm:py-4 sm:px-8 rounded-lg text-base sm:text-lg transition duration-300 w-full sm:w-auto">
+                    <i class="fas fa-info-circle mr-2"></i>En savoir plus
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos du Club -->
+    <section id="club" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">Notre Club</h2>
+                <p class="section-subtitle text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">20 ans d'histoire et de passion pour la boxe française</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 sm:gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 sm:mb-6">Historique du club</h3>
+                    <p class="responsive-text text-gray-600 mb-4 sm:mb-6 leading-relaxed">Le club de l'ASBF Rambouillet a été créé en 2003 par Mr Jean Jacques Lenotte, il a donc fêté ses 20 ans en 2023 ! Au cours des années qui ont suivi la création du club jusqu'à aujourd'hui le nombre de licenciés n'a cessé d'augmenter.</p>
+                    <p class="responsive-text text-gray-600 mb-4 sm:mb-6 leading-relaxed">La boxe française est un sport ouvert à tous, qui se pratique à tout âge et qui contrairement aux idées reçues n'est pas violent. L'année 2005 a été marquée par l'organisation de la coupe départementale à Rambouillet.</p>
+                    <div class="grid grid-cols-2 gap-4 sm:gap-6">
+                        <div class="text-center">
+                            <div class="text-2xl sm:text-3xl font-bold text-primary mb-2">20+</div>
+                            <div class="text-sm sm:text-base text-gray-600">Années d'expérience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl sm:text-3xl font-bold text-primary mb-2">100+</div>
+                            <div class="text-sm sm:text-base text-gray-600">Licenciés actifs</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-100 p-6 sm:p-8 rounded-lg">
+                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">Nos Champions</h4>
+                    <div class="space-y-3 sm:space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-medal text-primary text-lg sm:text-xl mr-3 sm:mr-4 mt-1"></i>
+                            <span class="text-xs sm:text-sm leading-relaxed">Johann BUSNOULT - Champion de France cadet 2008</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-trophy text-primary text-lg sm:text-xl mr-3 sm:mr-4 mt-1"></i>
+                            <span class="text-xs sm:text-sm leading-relaxed">Cassandre FREMEAU - Championne du Monde cadette 2013</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-crown text-primary text-lg sm:text-xl mr-3 sm:mr-4 mt-1"></i>
+                            <span class="text-xs sm:text-sm leading-relaxed">Gabrielle BAILLEUL - Championne du Monde cadette 2018</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-star text-primary text-lg sm:text-xl mr-3 sm:mr-4 mt-1"></i>
+                            <span class="text-xs sm:text-sm leading-relaxed">Salomé DUGACHARD - Championne IdF cadette 2020</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Labels et Reconnaissance -->
+    <section class="section-padding bg-gray-100">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">Labels & Reconnaissance</h2>
+                <p class="section-subtitle text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">Excellence et éthique reconnues officiellement</p>
+            </div>
+            <div class="mobile-grid-1 tablet-grid-2 lg:grid-cols-3 grid gap-6 sm:gap-8">
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom card-hover">
+                    <div class="text-center mb-4 sm:mb-6">
+                        <i class="fas fa-award text-4xl sm:text-5xl text-primary mb-3 sm:mb-4"></i>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-900">Label Argent</h3>
+                    </div>
+                    <p class="text-sm sm:text-base text-gray-600 text-center leading-relaxed">Catégorie "Savate pour tous" récompensant la présence féminine dans le club (45% de femmes)</p>
+                </div>
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom card-hover">
+                    <div class="text-center mb-4 sm:mb-6">
+                        <i class="fas fa-child text-4xl sm:text-5xl text-primary mb-3 sm:mb-4"></i>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-900">Label Bronze Jeune</h3>
+                    </div>
+                    <p class="text-sm sm:text-base text-gray-600 text-center leading-relaxed">Récompense la présence de mineurs dans le club et l'engagement envers la jeunesse</p>
+                </div>
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom card-hover">
+                    <div class="text-center mb-4 sm:mb-6">
+                        <i class="fas fa-medal text-4xl sm:text-5xl text-primary mb-3 sm:mb-4"></i>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-900">Médaille Bronze</h3>
+                    </div>
+                    <p class="text-sm sm:text-base text-gray-600 text-center leading-relaxed">Jean-Jacques Lenotte a reçu la Médaille de bronze de la Jeunesse des Sports en 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Entraînements -->
+    <section id="entrainements" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">Horaires d'Entraînement</h2>
+                <p class="section-subtitle text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">Trouvez le créneau qui vous convient</p>
+            </div>
+            <div class="bg-gray-50 rounded-lg p-4 sm:p-8">
+                <div class="mobile-grid-1 sm:grid-cols-2 lg:grid-cols-4 grid gap-4 sm:gap-6">
+                    <div class="bg-white p-4 sm:p-6 rounded-lg shadow">
+                        <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4 text-center">Mardi</h3>
+                        <div class="text-center">
+                            <div class="text-gray-600 text-sm sm:text-base">20h - 22h</div>
+                            <div class="text-primary font-semibold text-sm sm:text-base">Savate Boxe Française</div>
+                            <div class="text-xs sm:text-sm text-gray-500">CLAE - Clairbois</div>
+                            <div class="text-xs sm:text-sm text-gray-500">Tout public</div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 sm:p-6 rounded-lg shadow">
+                        <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4 text-center">Mercredi</h3>
+                        <div class="text-center">
+                            <div class="text-gray-600 text-sm sm:text-base">20h30 - 22h</div>
+                            <div class="text-primary font-semibold text-sm sm:text-base">Savate Boxe Française</div>
+                            <div class="text-xs sm:text-sm text-gray-500">Gymnase du Vieux Moulin</div>
+                            <div class="text-xs sm:text-sm text-gray-500">Tout public</div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 sm:p-6 rounded-lg shadow">
+                        <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4 text-center">Jeudi</h3>
+                        <div class="space-y-3">
+                            <div class="text-center">
+                                <div class="text-gray-600 text-sm sm:text-base">19h - 20h</div>
+                                <div class="text-primary font-semibold text-sm sm:text-base">Savate Forme</div>
+                                <div class="text-xs sm:text-sm text-gray-500">CLAE - Clairbois</div>
+                                <div class="text-xs sm:text-sm text-gray-500">Tout public</div>
+                            </div>
+                            <div class="text-center border-t pt-3">
+                                <div class="text-gray-600 text-sm sm:text-base">20h - 22h</div>
+                                <div class="text-primary font-semibold text-sm sm:text-base">Savate Boxe Française</div>
+                                <div class="text-xs sm:text-sm text-gray-500">Compétiteurs</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 sm:p-6 rounded-lg shadow">
+                        <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4 text-center">Vendredi</h3>
+                        <div class="text-center">
+                            <div class="text-gray-600 text-sm sm:text-base">20h30 - 22h</div>
+                            <div class="text-primary font-semibold text-sm sm:text-base">Savate Boxe Française</div>
+                            <div class="text-xs sm:text-sm text-gray-500">CLAE - Clairbois</div>
+                            <div class="text-xs sm:text-sm text-gray-500">Tout public</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 sm:mt-8">
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">Localisation des salles</h3>
+                    <ul class="space-y-2 text-sm sm:text-base text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary mr-2 mt-1"></i>
+                            <span>Gymnase du Vieux Moulin : rue de l'étang d'Or à Rambouillet</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary mr-2 mt-1"></i>
+                            <span>CLAE Clairbois : situé à Clairbois (derrière la Clairière) au niveau du tennis club</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-6 sm:mt-8 text-center">
+                    <p class="text-sm sm:text-base text-gray-600 mb-4">
+                        <i class="fas fa-info-circle text-primary mr-2"></i>
+                        Inscription ouverte à partir de 16 ans
+                    </p>
+                    <button onclick="scrollToSection('contact')" class="bg-primary hover:bg-green-500 text-white font-bold py-3 px-6 rounded-lg transition duration-300 text-sm sm:text-base">
+                        <i class="fas fa-calendar-alt mr-2"></i>Contactez-nous pour vous inscrire
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipement -->
+    <section class="section-padding bg-gray-100">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">Équipement</h2>
+                <p class="section-subtitle text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">Tout ce qu'il faut pour pratiquer la boxe française</p>
+            </div>
+            <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">Équipement obligatoire :</h3>
+                <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3 text-sm sm:text-base"></i>
+                            <span class="text-sm sm:text-base">Protège-dents</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3 text-sm sm:text-base"></i>
+                            <span class="text-sm sm:text-base">Gants de boxe</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3 text-sm sm:text-base"></i>
+                            <span class="text-sm sm:text-base">Protège-tibias</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3 text-sm sm:text-base"></i>
+                            <span class="text-sm sm:text-base">Coquille</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3 text-sm sm:text-base"></i>
+                            <span class="text-sm sm:text-base">Chaussures de boxe française</span>
+                        </li>
+                    </ul>
+                    <div class="bg-primary text-white p-4 sm:p-6 rounded-lg">
+                        <h4 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Offre Club</h4>
+                        <p class="mb-2 text-sm sm:text-base">Équipement complet (sauf chaussures)</p>
+                        <div class="text-2xl sm:text-3xl font-bold">42€</div>
+                        <p class="text-xs sm:text-sm mt-2">Chaussures disponibles pour 65€</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Techniques -->
+    <section id="techniques" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">Les Techniques</h2>
+                <p class="text-base sm:text-xl text-gray-600 max-w-4xl mx-auto italic leading-relaxed">"La Boxe Française est une science profonde qui exige beaucoup de sang-froid, de calcul, d'agilité, de force. C'est le plus beau développement de la vigueur humaine." - Théophile Gautier</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 sm:gap-12">
+                <div>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">Attaques avec les poings</h3>
+                    <div class="space-y-4 sm:space-y-6">
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">Le Direct</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Coups de poing portés par un mouvement de piston dans un plan frontal.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">Le Crochet</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Coups de poing portés par un mouvement combinant le balancé et le jeté direct dans un plan latéral.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">L'Uppercut</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Coups de poing portés par un mouvement combinant le balancé et le jeté direct dans un plan frontal.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">Le Swing</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Coups de poing portés par un mouvement de balancé dans un plan latéral.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">Attaques avec les pieds</h3>
+                    <div class="space-y-4 sm:space-y-6">
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">Le Fouetté</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Coup de pied latéral pouvant être placé sur les parties basses, médianes ou hautes avec la pointe de la chaussure.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">Le Chassé</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Coup de pied frontal ou latéral porté par mouvement de piston, il faut toucher la cible avec le talon.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 sm:p-6 rounded-lg">
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-2 sm:mb-3">Le Revers</h4>
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">Attaque de pied en balançant la jambe de l'intérieur vers l'extérieur, peut être frontal ou latéral.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétitions -->
+    <section id="competitions" class="section-padding bg-gray-100">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">Compétitions</h2>
+                <p class="section-subtitle text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">L'excellence sportive au service de la performance</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 sm:gap-12">
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom">
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">L'Assaut</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6 leading-relaxed">Forme de compétition qui se déroule à partir de rencontres à la "touche" où toute puissance des coups est exclue. La recherche du "Hors Combat" y est totalement proscrite.</p>
+                    <div class="bg-gray-50 p-3 sm:p-4 rounded">
+                        <h4 class="font-bold text-primary mb-2 text-sm sm:text-base">Caractéristiques :</h4>
+                        <ul class="text-xs sm:text-sm text-gray-600 space-y-1">
+                            <li>• Coups contrôlés et précis</li>
+                            <li>• Technique avant la puissance</li>
+                            <li>• Surface délimitée</li>
+                            <li>• Temps limité par reprises</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom">
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">Le Combat</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6 leading-relaxed">Forme de compétition qui autorise la puissance des coups. La recherche du "Hors Combat" est donc possible et autorisée, dans le respect des techniques codifiées.</p>
+                    <div class="bg-gray-50 p-3 sm:p-4 rounded">
+                        <h4 class="font-bold text-primary mb-2 text-sm sm:text-base">Caractéristiques :</h4>
+                        <ul class="text-xs sm:text-sm text-gray-600 space-y-1">
+                            <li>• Coups avec puissance</li>
+                            <li>• KO possible</li>
+                            <li>• Surface délimitée (ring)</li>
+                            <li>• Techniques codifiées</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Grades -->
+            <div class="mt-12 sm:mt-16">
+                <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8 text-center">Les Grades en Boxe Française</h3>
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-custom">
+                    <div class="mobile-grid-1 md:grid-cols-3 grid gap-4 sm:gap-6">
+                        <div>
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-3 sm:mb-4">Initiation</h4>
+                            <div class="space-y-2">
+                                <div class="flex items-center">
+                                    <div class="w-5 h-5 sm:w-6 sm:h-6 bg-blue-500 rounded-full mr-3"></div>
+                                    <span class="text-xs sm:text-sm">Gant bleu (1er degré)</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-5 h-5 sm:w-6 sm:h-6 bg-green-500 rounded-full mr-3"></div>
+                                    <span class="text-xs sm:text-sm">Gant vert (2ème degré)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-3 sm:mb-4">Perfectionnement</h4>
+                            <div class="space-y-2">
+                                <div class="flex items-center">
+                                    <div class="w-5 h-5 sm:w-6 sm:h-6 bg-red-500 rounded-full mr-3"></div>
+                                    <span class="text-xs sm:text-sm">Gant rouge (3ème degré)</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-5 h-5 sm:w-6 sm:h-6 bg-white border-2 border-gray-400 rounded-full mr-3"></div>
+                                    <span class="text-xs sm:text-sm">Gant blanc (4ème degré)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-lg sm:text-xl font-bold text-primary mb-3 sm:mb-4">Maîtrise & Expertise</h4>
+                            <div class="space-y-2">
+                                <div class="flex items-center">
+                                    <div class="w-5 h-5 sm:w-6 sm:h-6 bg-yellow-500 rounded-full mr-3"></div>
+                                    <span class="text-xs sm:text-sm">Gant jaune (5ème degré)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16">
+                <h2 class="section-title text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Contactez-nous</h2>
+                <p class="section-subtitle text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto">Prêt à commencer votre aventure dans la boxe française ?</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8 sm:gap-12">
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">Informations de Contact</h3>
+                    <div class="space-y-4 sm:space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary text-lg sm:text-2xl mr-4 sm:mr-6 mt-1"></i>
+                            <div>
+                                <div class="font-semibold text-sm sm:text-base">Lieux d'entraînement</div>
+                                <div class="text-gray-300 text-xs sm:text-sm leading-relaxed">Gymnase du Vieux Moulin - Rue de l'étang d'Or, Rambouillet</div>
+                                <div class="text-gray-300 text-xs sm:text-sm leading-relaxed">CLAE Clairbois - Derrière la Clairière, niveau tennis club</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-primary text-lg sm:text-2xl mr-4 sm:mr-6"></i>
+                            <div>
+                                <div class="font-semibold text-sm sm:text-base">Téléphone</div>
+                                <div class="text-gray-300 text-sm sm:text-base">01 34 83 15 27</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-primary text-lg sm:text-2xl mr-4 sm:mr-6"></i>
+                            <div>
+                                <div class="font-semibold text-sm sm:text-base">Email</div>
+                                <div class="text-gray-300 text-sm sm:text-base">contact@asbf-rambouillet.fr</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-clock text-primary text-lg sm:text-2xl mr-4 sm:mr-6 mt-1"></i>
+                            <div>
+                                <div class="font-semibold text-sm sm:text-base">Horaires d'entraînement</div>
+                                <div class="text-gray-300 text-xs sm:text-sm">Mardi, Mercredi, Jeudi, Vendredi - 19h à 22h</div>
+                                <div class="text-xs text-gray-400 mt-1">Inscription à partir de 16 ans</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 sm:mt-8">
+                        <h4 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Suivez-nous</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-primary hover:bg-green-500 p-2 sm:p-3 rounded-full transition duration-300">
+                                <i class="fab fa-facebook-f text-white text-sm sm:text-base"></i>
+                            </a>
+                            <a href="#" class="bg-primary hover:bg-green-500 p-2 sm:p-3 rounded-full transition duration-300">
+                                <i class="fab fa-instagram text-white text-sm sm:text-base"></i>
+                            </a>
+                            <a href="#" class="bg-primary hover:bg-green-500 p-2 sm:p-3 rounded-full transition duration-300">
+                                <i class="fab fa-youtube text-white text-sm sm:text-base"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-6 sm:p-8 rounded-lg">
+                    <h3 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">Demande d'Information</h3>
+                    <form action="https://formspree.io/f/xvgbpelq" method="POST" class="space-y-4 sm:space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-3 sm:gap-4">
+                            <div>
+                                <label class="block text-xs sm:text-sm font-semibold mb-2">Prénom</label>
+                                <input 
+                                    type="text" 
+                                    name="prenom" 
+                                    required
+                                    class="w-full px-3 py-2 sm:px-4 sm:py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:border-primary text-white text-sm sm:text-base"
+                                >
+                            </div>
+                            <div>
+                                <label class="block text-xs sm:text-sm font-semibold mb-2">Nom</label>
+                                <input 
+                                    type="text" 
+                                    name="nom" 
+                                    required
+                                    class="w-full px-3 py-2 sm:px-4 sm:py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:border-primary text-white text-sm sm:text-base"
+                                >
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs sm:text-sm font-semibold mb-2">Email</label>
+                            <input 
+                                type="email" 
+                                name="email" 
+                                required
+                                class="w-full px-3 py-2 sm:px-4 sm:py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:border-primary text-white text-sm sm:text-base"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs sm:text-sm font-semibold mb-2">Téléphone</label>
+                            <input 
+                                type="tel" 
+                                name="telephone"
+                                class="w-full px-3 py-2 sm:px-4 sm:py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:border-primary text-white text-sm sm:text-base"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs sm:text-sm font-semibold mb-2">Discipline d'intérêt</label>
+                            <select 
+                                name="discipline" 
+                                class="w-full px-3 py-2 sm:px-4 sm:py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:border-primary text-white text-sm sm:text-base"
+                            >
+                                <option value="">Sélectionnez une discipline</option>
+                                <option value="Savate Boxe Française">Savate Boxe Française</option>
+                                <option value="Savate Forme">Savate Forme</option>
+                                <option value="Compétition">Compétition</option>
+                                <option value="Découverte - Cours d'essai">Découverte - Cours d'essai</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs sm:text-sm font-semibold mb-2">Message</label>
+                            <textarea 
+                                rows="4" 
+                                name="message"
+                                class="w-full px-3 py-2 sm:px-4 sm:py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:border-primary text-white text-sm sm:text-base" 
+                                placeholder="Votre message..."
+                            ></textarea>
+                        </div>
+                        
+                        <button 
+                            type="submit" 
+                            class="w-full bg-primary hover:bg-green-500 text-white font-bold py-3 px-4 sm:py-4 sm:px-6 rounded-lg transition duration-300 text-sm sm:text-base"
+                        >
+                            <i class="fas fa-paper-plane mr-2"></i>Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-6 sm:py-8">
+        <div class="max-w-7xl mx-auto mobile-px sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <div class="flex items-center">
+                    <div class="h-8 w-8 sm:h-10 sm:w-10 bg-primary rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-hand-rock text-white text-sm sm:text-lg"></i>
+                    </div>
+                    <span class="text-base sm:text-lg font-bold">
+                        <span class="text-primary">ASBF</span> Rambouillet
+                    </span>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400 text-sm sm:text-base">&copy; 2011-2025 ASBF-Rambouillet. Tous droits réservés.</p>
+                    <p class="text-gray-400 text-xs sm:text-sm mt-1">Association Sportive de Boxe Française - Rambouillet, Yvelines</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
